@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Information -->
+    <string name="app_name">时光纪</string>
+    <string name="app_description">一个简单的日常备忘录应用</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">首页</string>
+    <string name="add_memo">添加备忘录</string>
+    <string name="edit_memo">编辑备忘录</string>
+    <string name="delete_memo">删除备忘录</string>
+    
+    <!-- Memo Details -->
+    <string name="memo_title">标题</string>
+    <string name="memo_content">内容</string>
+    <string name="memo_date">日期</string>
+    <string name="memo_save">保存</string>
+    <string name="memo_cancel">取消</string>
+    
+    <!-- Notifications -->
+    <string name="notification_title">提醒</string>
+    <string name="notification_channel_name">提醒通知</string>
+    <string name="notification_channel_description">备忘录提醒的通知</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_notifications">通知</string>
+    <string name="settings_about">关于</string>
+</resources>

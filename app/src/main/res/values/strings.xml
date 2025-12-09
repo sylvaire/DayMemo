@@ -1,0 +1,30 @@
+<resources>
+    <!-- App Information -->
+    <string name="app_name">Day Memo</string>
+    <string name="app_description">A simple daily memo application</string>
+
+    <!-- Main Screen -->
+    <string name="main_title">Home</string>
+    <string name="add_memo">Add Memo</string>
+    <string name="edit_memo">Edit Memo</string>
+    <string name="delete_memo">Delete Memo</string>
+
+    <!-- Memo Details -->
+    <string name="memo_title">Title</string>
+    <string name="memo_content">Content</string>
+    <string name="memo_date">Date</string>
+    <string name="memo_save">Save</string>
+    <string name="memo_cancel">Cancel</string>
+
+    <!-- Notifications -->
+    <string name="notification_title">Reminder</string>
+    <string name="notification_channel_name">Reminders</string>
+    <string name="notification_channel_description">Notifications for memo reminders</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_about">About</string>
+</resources>
