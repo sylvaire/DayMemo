@@ -35,12 +35,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Celebration
+import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.outlined.FileDownload
-import androidx.compose.material.icons.outlined.FileUpload
+import androidx.compose.material.icons.filled.Upload
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -385,7 +386,8 @@ fun MainScreen() {
                                     }
                                     DropdownMenu(
                                             expanded = showMenu,
-                                            onDismissRequest = { showMenu = false }
+                                            onDismissRequest = { showMenu = false },
+                                            modifier = Modifier.padding(horizontal = 8.dp)
                                     ) {
                                         DropdownMenuItem(
                                                 text = {
@@ -393,7 +395,8 @@ fun MainScreen() {
                                                             "导出数据",
                                                             style =
                                                                     MaterialTheme.typography
-                                                                            .bodyMedium
+                                                                            .bodyLarge,
+                                                            fontWeight = FontWeight.Medium
                                                     )
                                                 },
                                                 onClick = {
@@ -407,12 +410,33 @@ fun MainScreen() {
                                                     exportLauncher.launch(fileName)
                                                 },
                                                 leadingIcon = {
-                                                    Icon(
-                                                            Icons.Outlined.FileUpload,
-                                                            contentDescription = null,
-                                                            tint = MaterialTheme.colorScheme.primary
-                                                    )
-                                                }
+                                                    Box(
+                                                            modifier =
+                                                                    Modifier.size(40.dp)
+                                                                            .background(
+                                                                                    color =
+                                                                                            MaterialTheme
+                                                                                                    .colorScheme
+                                                                                                    .primary
+                                                                                                    .copy(
+                                                                                                            alpha =
+                                                                                                                    0.1f
+                                                                                                    ),
+                                                                                    shape =
+                                                                                            CircleShape
+                                                                            ),
+                                                            contentAlignment = Alignment.Center
+                                                    ) {
+                                                        Icon(
+                                                                Icons.Default.Upload,
+                                                                contentDescription = null,
+                                                                modifier = Modifier.size(20.dp),
+                                                                tint =
+                                                                        MaterialTheme.colorScheme
+                                                                                .primary
+                                                        )
+                                                    }
+                                                },
                                         )
                                         DropdownMenuItem(
                                                 text = {
@@ -420,7 +444,8 @@ fun MainScreen() {
                                                             "导入数据",
                                                             style =
                                                                     MaterialTheme.typography
-                                                                            .bodyMedium
+                                                                            .bodyLarge,
+                                                            fontWeight = FontWeight.Medium
                                                     )
                                                 },
                                                 onClick = {
@@ -430,12 +455,43 @@ fun MainScreen() {
                                                     )
                                                 },
                                                 leadingIcon = {
-                                                    Icon(
-                                                            Icons.Outlined.FileDownload,
-                                                            contentDescription = null,
-                                                            tint = MaterialTheme.colorScheme.primary
-                                                    )
-                                                }
+                                                    Box(
+                                                            modifier =
+                                                                    Modifier.size(40.dp)
+                                                                            .background(
+                                                                                    color =
+                                                                                            MaterialTheme
+                                                                                                    .colorScheme
+                                                                                                    .secondary
+                                                                                                    .copy(
+                                                                                                            alpha =
+                                                                                                                    0.1f
+                                                                                                    ),
+                                                                                    shape =
+                                                                                            CircleShape
+                                                                            ),
+                                                            contentAlignment = Alignment.Center
+                                                    ) {
+                                                        Icon(
+                                                                Icons.Default.Download,
+                                                                contentDescription = null,
+                                                                modifier = Modifier.size(20.dp),
+                                                                tint =
+                                                                        MaterialTheme.colorScheme
+                                                                                .secondary.takeIf {
+                                                                            MaterialTheme
+                                                                                    .colorScheme
+                                                                                    .primary !=
+                                                                                    MaterialTheme
+                                                                                            .colorScheme
+                                                                                            .secondary
+                                                                        }
+                                                                                ?: MaterialTheme
+                                                                                        .colorScheme
+                                                                                        .primary
+                                                        )
+                                                    }
+                                                },
                                         )
                                     }
                                 }
@@ -461,7 +517,8 @@ fun MainScreen() {
                                         }
                                         DropdownMenu(
                                                 expanded = showMenu,
-                                                onDismissRequest = { showMenu = false }
+                                                onDismissRequest = { showMenu = false },
+                                                modifier = Modifier.padding(horizontal = 8.dp)
                                         ) {
                                             DropdownMenuItem(
                                                     text = {
@@ -469,7 +526,8 @@ fun MainScreen() {
                                                                 "导出数据",
                                                                 style =
                                                                         MaterialTheme.typography
-                                                                                .bodyMedium
+                                                                                .bodyLarge,
+                                                                fontWeight = FontWeight.Medium
                                                         )
                                                     },
                                                     onClick = {
@@ -483,14 +541,34 @@ fun MainScreen() {
                                                         exportLauncher.launch(fileName)
                                                     },
                                                     leadingIcon = {
-                                                        Icon(
-                                                                Icons.Outlined.FileUpload,
-                                                                contentDescription = null,
-                                                                tint =
-                                                                        MaterialTheme.colorScheme
-                                                                                .primary
-                                                        )
-                                                    }
+                                                        Box(
+                                                                modifier =
+                                                                        Modifier.size(40.dp)
+                                                                                .background(
+                                                                                        color =
+                                                                                                MaterialTheme
+                                                                                                        .colorScheme
+                                                                                                        .primary
+                                                                                                        .copy(
+                                                                                                                alpha =
+                                                                                                                        0.1f
+                                                                                                        ),
+                                                                                        shape =
+                                                                                                CircleShape
+                                                                                ),
+                                                                contentAlignment = Alignment.Center
+                                                        ) {
+                                                            Icon(
+                                                                    Icons.Default.Upload,
+                                                                    contentDescription = null,
+                                                                    modifier = Modifier.size(20.dp),
+                                                                    tint =
+                                                                            MaterialTheme
+                                                                                    .colorScheme
+                                                                                    .primary
+                                                            )
+                                                        }
+                                                    },
                                             )
                                             DropdownMenuItem(
                                                     text = {
@@ -498,7 +576,8 @@ fun MainScreen() {
                                                                 "导入数据",
                                                                 style =
                                                                         MaterialTheme.typography
-                                                                                .bodyMedium
+                                                                                .bodyLarge,
+                                                                fontWeight = FontWeight.Medium
                                                         )
                                                     },
                                                     onClick = {
@@ -508,14 +587,45 @@ fun MainScreen() {
                                                         )
                                                     },
                                                     leadingIcon = {
-                                                        Icon(
-                                                                Icons.Outlined.FileDownload,
-                                                                contentDescription = null,
-                                                                tint =
-                                                                        MaterialTheme.colorScheme
-                                                                                .primary
-                                                        )
-                                                    }
+                                                        Box(
+                                                                modifier =
+                                                                        Modifier.size(40.dp)
+                                                                                .background(
+                                                                                        color =
+                                                                                                MaterialTheme
+                                                                                                        .colorScheme
+                                                                                                        .secondary
+                                                                                                        .copy(
+                                                                                                                alpha =
+                                                                                                                        0.1f
+                                                                                                        ),
+                                                                                        shape =
+                                                                                                CircleShape
+                                                                                ),
+                                                                contentAlignment = Alignment.Center
+                                                        ) {
+                                                            Icon(
+                                                                    Icons.Default.Download,
+                                                                    contentDescription = null,
+                                                                    modifier = Modifier.size(20.dp),
+                                                                    tint =
+                                                                            MaterialTheme
+                                                                                    .colorScheme
+                                                                                    .secondary
+                                                                                    .takeIf {
+                                                                                        MaterialTheme
+                                                                                                .colorScheme
+                                                                                                .primary !=
+                                                                                                MaterialTheme
+                                                                                                        .colorScheme
+                                                                                                        .secondary
+                                                                                    }
+                                                                                    ?: MaterialTheme
+                                                                                            .colorScheme
+                                                                                            .primary
+                                                            )
+                                                        }
+                                                    },
                                             )
                                         }
                                     }
