@@ -30,12 +30,12 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Notes
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.outlined.CalendarMonth
 import androidx.compose.material.icons.outlined.EventRepeat
-import androidx.compose.material.icons.outlined.Notes
 import androidx.compose.material.icons.outlined.Notifications
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -507,7 +507,8 @@ fun AnniversaryDetailDialog(
                                                                         ) {
                                                                                 DetailRow(
                                                                                         icon =
-                                                                                                Icons.Outlined
+                                                                                                Icons.AutoMirrored
+                                                                                                        .Outlined
                                                                                                         .Notes,
                                                                                         label =
                                                                                                 "备注",
